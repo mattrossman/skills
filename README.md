@@ -40,6 +40,7 @@ In addition to the work itself, I also use skills for self-improvement to variou
 ### Integrations
 
 - [/me-twitter](skills/me-twitter/SKILL.md): Read and search public X/Twitter posts, threads, and profiles.
+- [/me-youtube-transcript](skills/me-youtube-transcript/SKILL.md): Fetch captions and optional video metadata.
 
 ### Agent guidance
 
