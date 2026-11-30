@@ -56,7 +56,7 @@ npx skills add mattrossman/skills
 
 ## Develop locally
 
-Clone the repo, then link each skill into `~/.agents/skills/` and link that into `~/.claude/skills/`. For example:
+Clone the repo. To link one skill for Codex and Claude Code, use this example.
 
 ```sh
 gh repo clone mattrossman/skills
@@ -66,10 +66,14 @@ ln -s "$PWD/skills/me-trim-comments" ~/.agents/skills/me-trim-comments
 ln -s ~/.agents/skills/me-trim-comments ~/.claude/skills/me-trim-comments
 ```
 
-To link all repo skills for Codex and Claude Code (or re-link after a pull), run:
+To link all skills, run the sync script after cloning or pulling.
 
 ```sh
 ./scripts/sync-skills.sh
 ```
+
+The script reports conflicts and preserves existing copies and links.
+
+To load [GUIDANCE.md](GUIDANCE.md) at startup, follow the [dotfiles guidance setup](https://github.com/mattrossman/dotfiles#agent-guidance).
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for maintenance guidance.

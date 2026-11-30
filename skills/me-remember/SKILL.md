@@ -5,11 +5,14 @@ description: Choose the right scope and destination for agent memory. Use when s
 
 ## Scope
 
-Choose the memory file whose scope matches the request. Follow the user's configured locations and how each agent loads them. For a setup using `~/.agents/`:
+Choose the source that matches the request. If `~/.agents/AGENTS.md` is assembled, look in `AGENTS.includes` for the configured sources.
 
-- Repository-specific: use a memory file in that repository, not home-directory memory.
-- Shared across projects: use `~/.agents/AGENTS.md`.
-- Local or personal: use `~/.agents/AGENTS.local.md`. Never stage or commit it.
+- Repository-specific: use the instructions for that repository.
+- Shared across projects: use the configured shared guidance source.
+- Private and portable: use the private guidance source for that context.
+- Machine-specific: use `~/.agents/AGENTS.local.md` if configured. Keep it untracked.
+
+After editing a source, run the configured refresh command.
 
 Ask if the intended scope or configured location is unclear.
 

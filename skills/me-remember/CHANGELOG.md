@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30
+
+### Choose the source of assembled guidance
+
+Find the source in the local include list. Refresh after editing it.
+
 ## 2026-11-18
 
 ### Clarify the memory workflow
