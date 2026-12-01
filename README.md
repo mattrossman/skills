@@ -14,6 +14,7 @@ In addition to the work itself, I also use skills for self-improvement to variou
 - [/me-draft-change](skills/me-draft-change/SKILL.md): Implement a plan as uncommitted local changes.
 - [/me-draft-pr](skills/me-draft-pr/SKILL.md): Draft a pull request title and description for review.
 - [/me-draft-review-comment](skills/me-draft-review-comment/SKILL.md): Draft a review comment and identify its PR diff line.
+- [/me-docs](skills/me-docs/SKILL.md): Write and review READMEs, contributor guides, and other repository docs.
 
 ### Review and refine
 
