@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-19
+
+### Reuse writing guidance
+
+Recommend the existing writing and documentation skills when drafting or revising skills. Continue when they are unavailable. This keeps writing preferences in one place without making polish a blocker.
+
 ## 2026-11-11
 
 ### Check naming before proposing a skill

@@ -31,7 +31,7 @@ Keep skills and changelogs portable. Describe the behavior and its rationale wit
 
 Distinguish required tools and access from optional integrations. Offer a fallback when the task can still be completed.
 
-Skills should work independently when practical. If another skill would improve a step, name it as recommended and describe the fallback behavior so the step still works without it. If a skill is genuinely required, say why and explain what to do when it is unavailable. Do not assume a named skill is installed or that an installer resolves skill dependencies.
+Use an existing skill as the source of truth when its guidance applies. State whether it is required or recommended and what to do if it is unavailable. Do not assume an installer resolves skill dependencies.
 
 ## Migrating an installed skill
 

@@ -11,6 +11,8 @@ description: Create or improve a reusable skill, preserving the reasons behind e
 
 Preserve concrete details needed for the workflow, or verify that the user's configuration supplies them. Do not remove a working step without an equivalent.
 
+When writing or revising a skill, apply `me-simplify-writing` and the documentation guidance in `me-trim-comments` if available. If either is unavailable, continue and report which polish pass was skipped.
+
 ## Create
 
 1. Choose the skill's scope and destination from the user's request and existing conventions. Before proposing a name, read the destination's contribution instructions and inspect existing skill names. Prefix the user's personal skills with `me-`. If the destination is unclear, check the user's shared skills repository and draft portable instructions by default. Keep personal context in the user's configuration or private notes. Name the concrete action and match the frontmatter name to the directory.
