@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-19
+
+### Format review prerequisites as a checklist
+
+Use Markdown task-list items for actions remaining before review so GitHub renders checkboxes.
+
 ## 2026-11-16
 
 ### Verify the changed behavior
