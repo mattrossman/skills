@@ -22,5 +22,6 @@ description: Draft a concise, evidence-backed issue for review before creating i
 - Use a plain-language title scoped to the change.
 - Use short paragraphs for the problem, why it matters and the proposed fix. Default to about three sentences for a small issue.
 - Link claims to evidence. Pin code links to a revision and verify they show the relevant lines.
+- When proposing a related issue, briefly explain the connection in the body and link the issue.
 - Include a small, labeled example or file tree when it makes the proposed change clearer.
 - End every draft with a metadata table proposing relevant fields (e.g. team, status, priority, assignee, labels, project and relations in the issue tracker). Do not guess unavailable workspace details.

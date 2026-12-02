@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-19
+
+### Explain related issues
+
+Explain why a related issue matters in the description, so readers do not have to infer the connection from metadata.
+
 ## 2026-11-12
 
 ### Move draft iteration to shared writing guidance
