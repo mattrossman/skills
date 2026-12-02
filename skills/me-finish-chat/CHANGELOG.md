@@ -1,3 +1,9 @@
+## 2026-12-01
+
+### Match review queue entries by source link
+
+Check the configured queue for the task’s source link when the chat has no direct link to the entry. Require the same requested action before updating or removing it.
+
 ## 2026-11-17
 
 ### Clear unread state when finishing
