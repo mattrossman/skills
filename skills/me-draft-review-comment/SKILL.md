@@ -24,3 +24,5 @@ For GitHub, a diff anchor uses the SHA-256 of the repository-relative path: `#di
 ## Writing
 
 State the problem, impact or request plainly. Give a concrete user scenario and suggest a fix when useful. Cite evidence for factual claims and mark unverified assumptions. Keep comments short and avoid repetitive openings.
+
+Ask for the result you want to see and say what it would help you verify. When unsure, start with what makes sense and ask about the gap. Put secondary ideas in their own paragraph and lead with your reason in first person. When the user gives a merge caveat for an idea, include it briefly in the same sentence as the idea. Keep only context that explains the ask.

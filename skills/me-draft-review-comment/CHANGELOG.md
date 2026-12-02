@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-02
+
+### Clarify review requests
+
+Say what evidence would help the reviewer and preserve the priority of follow-ups.
+
 ## 2026-11-09
 
 ### Support multiple findings
