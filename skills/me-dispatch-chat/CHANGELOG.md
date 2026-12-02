@@ -1,4 +1,14 @@
+## 2026-11-19
+
+### Verify dispatched chats are pinned
+
+Check the pinned list after dispatch. If pinning is unavailable to the agent, give the user a clear handoff.
+
 ## 2026-11-18
+
+### Recognize mixed requests
+
+Make the dispatch trigger explicit when a separate chat is requested alongside work in the current conversation.
 
 ### Recognize follow-up dispatches
 

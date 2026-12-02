@@ -1,6 +1,6 @@
 ---
 name: me-dispatch-chat
-description: Use whenever the user asks to start or dispatch a separate chat or session, including a follow-up investigation. Prepare each task so the user can take the next step.
+description: Start or dispatch a separate user-owned chat or session, including follow-up investigations and requests combined with other work. Use when the user asks for another chat, even if work continues in the current one.
 ---
 
 ## Scope
@@ -22,7 +22,7 @@ Group links about the same task into one chat. Check for existing chats about ea
    In the handoff, explicitly ask the receiving chat to write for a user who has not read the dispatch prompt. Start its report with one or two sentences naming the original request, why it matters, and what the user asked it to resolve. Follow with a short recommendation and the next decision or action. Keep that opening glanceable, with detailed tracking, technical findings, and supporting evidence available afterward or in a linked note.
 2. Choose the existing project that owns the work. For a pull request, prefer the project for its repository. For work spanning repositories, use the primary project if one is clear. If there is no obvious project, use the agent's default projectless location. Honor a folder or project the user explicitly names.
 3. Create the chat and start the task using the current agent's available capabilities. Use the normal local project by default. Create a worktree only if the user asks for one.
-4. Pin the chat if the app supports it. Keep it pinned until the user has read the result. Do not assume that a finished run has been read.
+4. Pin the chat and verify it appears in the pinned list. Check sidebar organization actions as well as tools named for pinning. In Codex, moving a chat to the pinned section pins it. Keep it pinned until the user has read the result. If no permitted pin action is available, say so and ask the user to pin it.
 5. Give the user a way to open the chat and say what task was started.
 
 ## Chats from a queue
