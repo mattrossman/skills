@@ -28,6 +28,8 @@ Don't overuse prose. Leverage the smallest visual example that makes the point i
 
 ## Examples
 
+Use recognizable placeholders for values readers supply, such as `<full commit SHA>`. Use exact values when they help readers verify an observed result.
+
 ### Link to what you verified
 
 Replace a paragraph about how you checked the change with the result and a link the reader can inspect.
