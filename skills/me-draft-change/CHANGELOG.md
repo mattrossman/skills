@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03
+
+### Reuse the consolidated cleanup guidance
+
+Point the existing comment, test name, and documentation pass to `me-cleanup-code`.
+
 ## 2026-11-13
 
 ### Update issue status when implementation starts

@@ -11,7 +11,7 @@ description: Create or improve a reusable skill, preserving the reasons behind e
 
 Preserve concrete details needed for the workflow, or verify that the user's configuration supplies them. Do not remove a working step without an equivalent.
 
-When writing or revising a skill, apply `me-simplify-writing` and the documentation guidance in `me-trim-comments` if available. If either is unavailable, continue and report which polish pass was skipped.
+When writing or revising a skill, simplify the prose and point readers to facts owned by code or configuration. Use `me-simplify-writing` and the documentation guidance in `me-cleanup-code` if available.
 
 ## Create
 

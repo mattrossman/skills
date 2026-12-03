@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03
+
+### Reuse the consolidated documentation guidance
+
+Keep the prose and source-of-truth checks for skill drafts, and point to `me-cleanup-code` for documentation guidance.
+
 ## 2026-11-19
 
 ### Reuse writing guidance

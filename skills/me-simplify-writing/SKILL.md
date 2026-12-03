@@ -1,6 +1,6 @@
 ---
 name: me-simplify-writing
-description: Draft or revise copy in clear, simple English, including PR descriptions, issues, messages and documents. Use for copy drafting, draft corrections, or simplifying writing.
+description: Draft or revise copy in clear, simple English, including PR descriptions, issues, messages and documents. Use for copy drafting, draft corrections, or a quick trim of an existing draft.
 ---
 
 # Simplify writing

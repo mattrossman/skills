@@ -42,10 +42,7 @@
 
 # Code comments and naming
 
-- Name a value by what it is. A count is `fooCount`, not `foos`, so nobody wonders whether it holds the items.
-- When a field or function has edge cases a reader will ask about (parallel vs sequential, empty responses, off-by-one), give one compact example instead of describing the rule. Two or three lines, kind labels rather than invented dialogue (`text → [Read, Read] → Edit → reasoning → text`, then the resulting counts). Put it once at the canonical definition (schema or type) and have other sites point there.
-- Write the comment for clarity first, then trim it. Cut anything the name or code already says, and any "A, not B" where B follows from A.
-- Cite behavior from the system we actually run or test, not from a dependency we're phasing out.
+- Use the comment, naming, and example guidance in `me-cleanup-code` for code edits.
 - Don't ship a proxy for a metric when the exact value exists somewhere reachable (another file, a different event stream). A proxy that's biased along the axis being compared is worse than leaving the field empty and saying so.
 
 # PRs

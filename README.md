@@ -21,11 +21,11 @@ In addition to the work itself, I also use skills for self-improvement to variou
 - [/me-review-pr](skills/me-review-pr/SKILL.md): Review a PR and assess existing reviewer feedback.
 - [/me-address-feedback](skills/me-address-feedback/SKILL.md): Work through review feedback on a PR and draft replies.
 - [/me-explain-why](skills/me-explain-why/SKILL.md): Explain the purpose and rationale behind technical changes.
-- [/me-cleanup-code](skills/me-cleanup-code/SKILL.md): Clean up and independently review uncommitted changes.
+- [/me-cleanup-code](skills/me-cleanup-code/SKILL.md): Improve code readability and trim redundant comments, test names, and docs.
+- [/me-prepare-diff](skills/me-prepare-diff/SKILL.md): Clean up code, simplify prose, and get independent review of uncommitted changes.
 - [/me-second-opinion](skills/me-second-opinion/SKILL.md): Get an independent assessment from another coding agent.
 - [/me-workshop-names](skills/me-workshop-names/SKILL.md): Brainstorm and review names with a fresh agent.
-- [/me-trim-comments](skills/me-trim-comments/SKILL.md): Trim comments, test names, and documentation in unstaged changes.
-- [/me-simplify-writing](skills/me-simplify-writing/SKILL.md): Draft or revise copy in clear, simple English and keep saved drafts current.
+- [/me-simplify-writing](skills/me-simplify-writing/SKILL.md): Draft, revise, or trim prose in clear, simple English.
 - [/me-show-dont-tell](skills/me-show-dont-tell/SKILL.md): Make drafts concrete and cut prose the example makes redundant.
 - [/me-prepare-commits](skills/me-prepare-commits/SKILL.md): Prepare local changes for commits and push them after approval.
 
@@ -65,8 +65,8 @@ Clone the repo. To link one skill for Codex and Claude Code, use this example.
 gh repo clone mattrossman/skills
 cd skills
 mkdir -p ~/.agents/skills ~/.claude/skills
-ln -s "$PWD/skills/me-trim-comments" ~/.agents/skills/me-trim-comments
-ln -s ~/.agents/skills/me-trim-comments ~/.claude/skills/me-trim-comments
+ln -s "$PWD/skills/me-cleanup-code" ~/.agents/skills/me-cleanup-code
+ln -s ~/.agents/skills/me-cleanup-code ~/.claude/skills/me-cleanup-code
 ```
 
 To link all skills, run the sync script after cloning or pulling.
