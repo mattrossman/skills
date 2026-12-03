@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03
+
+### Keep routine CI checks out of PR drafts
+
+Use observed behavior as verification evidence and omit standard test and typecheck results that CI already reports.
+
 ## 2026-11-19
 
 ### Format review prerequisites as a checklist
