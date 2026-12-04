@@ -28,6 +28,16 @@ When writing or revising a skill, simplify the prose and point readers to facts 
 4. Add a changelog entry for the substantive change, including what changed and why. Generalize evidence and examples so they do not disclose private work context. Omit them if they cannot be safely generalized. Do not invent missing rationale.
 5. Report what changed and show the diff.
 
+## Verify behavior
+
+Run one fresh-context trial when asked or when a workflow change is hard to verify by inspection. Skip wording-only edits unless asked.
+
+1. Pick one realistic request and decide what the agent should do or produce. If tuning a reported failure, reuse the observed result or try the current skill first.
+2. Give a fresh agent the candidate skill, the request, and the context it would have in normal use. Keep the expected result and edit history out of its prompt. Use fixtures when live tools are unnecessary.
+3. Compare the result with the expected behavior. If it misses, revise the skill and retry once with another fresh agent. Add a second scenario only to check a distinct behavior at risk.
+
+Report what happened. If a fresh agent is unavailable, walk through the scenario and say what remains unverified.
+
 ## Migrate
 
 Compare the installed skill with any existing repo version, including supporting files and changelog. Preserve useful behavior and decision history while keeping personal settings in the user's configuration. Before replacing an installed directory, archive the complete original outside skill discovery and verify the backup. With authorization, link the installed path to the repo source, preserve working agent links, and verify each link and fresh-session discovery. Restore the original if the swap fails.

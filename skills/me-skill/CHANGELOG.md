@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04
+
+### Verify skill behavior in fresh context
+
+Use a single trial to check workflow changes that are hard to verify by inspection. Reuse an observed failure as the baseline and retry once after a focused revision to keep verification lightweight.
+
 ## 2026-12-03
 
 ### Reuse the consolidated documentation guidance
