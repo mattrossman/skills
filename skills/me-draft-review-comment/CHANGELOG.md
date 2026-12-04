@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-04
+
+### Draft PR handoffs
+
+Draft handoffs on the PR where the recipient can act. Include a verified mention when the handoff needs their attention. Review findings still use the existing diff and evidence checks.
+
 ## 2026-12-02
 
 ### Clarify review requests
