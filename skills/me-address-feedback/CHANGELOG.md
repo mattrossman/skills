@@ -1,3 +1,9 @@
+## 2026-12-04
+
+### Identify actionable feedback before verifying it
+
+Use open review threads and explicit requests as the worklist. This keeps unverified or optional AI findings from turning into unsolicited fixes. Link each item to the thread or review body where the user can find it.
+
 ## 2026-12-02
 
 ### Give fix replies a concrete format

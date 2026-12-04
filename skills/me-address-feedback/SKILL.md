@@ -7,13 +7,13 @@ description: Work through review feedback on the user's PR. Verify open threads,
 
 ## Workflow
 
-1. Fetch every review thread on the PR (default: current branch), including review bodies and the user's existing replies. Skip threads the user already resolved or answered.
-2. Verify each comment before rating it. Check the code at the PR head, and real data (CI artifacts, traces, rollouts) where the claim is about runtime behavior. Diff against the base branch to tell new issues from existing ones.
+1. Read the PR's review threads, review bodies, and the user's existing replies (default: current branch). Build the worklist from open threads and explicit requests in review bodies. Skip threads the user already resolved or answered. Skip AI-generated findings marked unverified or presented as optional unless the user asks to investigate them.
+2. Verify each worklist item before rating it. Check the code at the PR head, and real data (CI artifacts, traces, rollouts) where the claim is about runtime behavior. Diff against the base branch to tell new issues from existing ones.
 3. Show an inventory table, most important first:
 
    | # | Comment | Verified? | New in this PR? | Priority |
 
-   - Comment: one sentence, linked to the thread's full URL.
+   - Comment: one sentence with a direct link to the inline thread or review body.
    - Verified: ✅ with the evidence (file:line, trace, run), or ⚠️ Plausible when not reproduced.
    - New in this PR: New, Not new (exists on base), or Partly (made stale by this PR).
    - Priority: 🔴 High, 🟠 Medium, 🟡 Low, ⚪ Trivial. Note the reviewer's own blocker/nit label.
