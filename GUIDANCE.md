@@ -12,7 +12,8 @@
 # Verifying claims
 
 - When making claims, always cite evidence (URL to docs, file/line specifier, etc.)
-- When citing URLs, write out the full URL instead of hyperlinked label so I can easily copy/paste from terminal — this applies to GitHub issues too (never just mention "issue #123", always include the full URL)
+- In replies to me, write out full source URLs so I can copy them from the terminal. Include the full URL for GitHub issues and PRs.
+- In drafts intended for GitHub, prefer native autolinks. Write same-repo references as `#123`, cross-repo references as `owner/repo#123`, and commit SHAs as plain text. Keep these references outside inline code in the draft. Use a direct link when pointing to a specific comment, a diff line, or an external source.
 - Exception for Linear issues: link them as a hyperlink labeled with the issue ID and title, like Linear's copy format: `[TEAM-123: Issue title](https://linear.app/...)`. A bare ID or URL doesn't tell me what the issue is about. If this makes copy/paste painful in a terminal, revisit.
 - When doing research, always include links to documentation that back up findings. Team members need trusted sources to verify claims — don't expect them to take things at face value.
 - When unusual errors occur before a third-party service executes our code, check that service's public status page before retrying, batching, or changing our implementation.
