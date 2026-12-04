@@ -1,18 +1,18 @@
 ---
 name: me-draft-review-comment
-description: Draft concise review comments for specific findings and identify the relevant pull request diff lines. Use when asked where to comment or to turn review findings into comments.
+description: Draft pull request review comments and handoffs. Use to turn review findings into comments, find where to comment, or hand off the next step on a PR.
 ---
 
 ## Scope
 
-Draft only the requested findings. Never post a comment without explicit authorization.
+Draft comments for the requested findings or handoff. Never post a comment without explicit authorization.
 
 ## Dependencies
 
-- One or more findings the user has already reviewed.
-- Access to the pull request, its head and base revisions, and the relevant code. If access is unavailable, explain what is missing rather than guessing.
+- Access to the pull request. If access is unavailable, explain what is missing.
+- For review comments, use findings the user has already reviewed and check the head revision, base revision, and relevant code.
 
-## Workflow
+## Review comments
 
 1. Identify the requested findings. Ask if it is unclear which ones to draft.
 2. For each finding, compare the PR head with its base and trace a realistic scenario. Distinguish newly introduced issues from pre-existing ones and link prior behavior when useful. Prefer an inline comment for a new issue. Use a separate note for a pre-existing issue unless asked otherwise.
@@ -20,6 +20,10 @@ Draft only the requested findings. Never post a comment without explicit authori
 4. For each finding, give a separate link and concise draft in a fenced block. For a non-inline note, give the draft without a diff-line link.
 
 For GitHub, a diff anchor uses the SHA-256 of the repository-relative path: `#diff-<hash>R<line>` for the new side or `L<line>` for the old side. Compute the hash with `printf %s "$path" | shasum -a 256` and verify the chosen line is in the displayed diff.
+
+## PR handoffs
+
+For a PR handoff, verify the current PR state and draft the update where the recipient can take the next step. Use their verified `@username` when you need their attention. If a second PR needs its own update, give that comment a distinct purpose. Show the destination and the complete draft in a fenced block.
 
 ## Writing
 
