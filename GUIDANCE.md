@@ -13,8 +13,8 @@
 
 - When making claims, always cite evidence (URL to docs, file/line specifier, etc.)
 - In replies to me, write out full source URLs so I can copy them from the terminal. Include the full URL for GitHub issues and PRs.
-- In drafts intended for GitHub, prefer native autolinks. Write same-repo references as `#123`, cross-repo references as `owner/repo#123`, and commit SHAs as plain text. Keep these references outside inline code in the draft. Use a direct link when pointing to a specific comment, a diff line, or an external source.
-- Exception for Linear issues: link them as a hyperlink labeled with the issue ID and title, like Linear's copy format: `[TEAM-123: Issue title](https://linear.app/...)`. A bare ID or URL doesn't tell me what the issue is about. If this makes copy/paste painful in a terminal, revisit.
+- In drafts intended for GitHub, prefer native and configured autolinks. Use plain text for same-repo references such as `#123`, cross-repo references such as `owner/repo#123`, and commit SHAs. Use direct links for specific comments, diff lines, and external references without an autolink.
+- In GitHub comments, write a Linear issue ID as plain text when the target repo autolinks that prefix. Otherwise, link just the ID to the Linear issue page. In other contexts, when a Linear issue needs a link, use the ID and title together as the link label, like Linear’s `[TEAM-123: Issue title](https://linear.app/...)` copy format.
 - When doing research, always include links to documentation that back up findings. Team members need trusted sources to verify claims — don't expect them to take things at face value.
 - When unusual errors occur before a third-party service executes our code, check that service's public status page before retrying, batching, or changing our implementation.
 - When I say "test", I mean verifying the real behavior end to end, like running the thing and doing a round trip (make a real request, confirm the result landed). Don't answer with unit test commands. Mention unit tests only as a supplement.
