@@ -15,7 +15,7 @@ When writing or revising a skill, simplify the prose and point readers to facts 
 
 ## Create
 
-1. Choose the skill's scope and destination from the user's request and existing conventions. Before proposing a name, read the destination's contribution instructions and inspect existing skill names. Prefix the user's personal skills with `me-`. If the destination is unclear, check the user's shared skills repository and draft portable instructions by default. Keep personal context in the user's configuration or private notes. Name the concrete action and match the frontmatter name to the directory.
+1. Choose the skill's scope and destination from its intended audience, the user's request, and existing conventions. Check configured private and shared destinations before choosing. Keep a personal workflow in the private destination; use a shared destination when the workflow is intended for sharing. If the destination remains unclear, ask. Before proposing a name, read the destination's contribution instructions and inspect existing skill names. Prefix the user's personal skills with `me-`. Name the concrete action and match the frontmatter name to the directory.
 2. Write a concise description that explains when the skill applies. Avoid redundant invocation instructions.
 3. Draft the workflow and its dependencies. Describe the behavior needed, include correctness-critical instructions, and provide fallbacks for optional skills or tools.
 4. Show the proposed name, description, and full body before creating the skill. Follow the destination's changelog convention. If there isn't one, create a changelog when the skill first changes substantively.

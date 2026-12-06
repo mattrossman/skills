@@ -12,6 +12,12 @@ Use a single trial to check workflow changes that are hard to verify by inspecti
 
 Keep the prose and source-of-truth checks for skill drafts, and point to `me-cleanup-code` for documentation guidance.
 
+## 2026-11-22
+
+### Choose the destination by audience
+
+Check configured private and shared destinations before drafting. A shared-repo default could put a personal workflow in a public repository.
+
 ## 2026-11-19
 
 ### Reuse writing guidance
