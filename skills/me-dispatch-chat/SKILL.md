@@ -22,13 +22,13 @@ Group links about the same task into one chat. Check for existing chats about ea
    In the handoff, explicitly ask the receiving chat to write for a user who has not read the dispatch prompt. Start its report with one or two sentences naming the original request, why it matters, and what the user asked it to resolve. Follow with a short recommendation and the next decision or action. Keep that opening glanceable, with detailed tracking, technical findings, and supporting evidence available afterward or in a linked note.
 2. Choose the existing project that owns the work. For a pull request, prefer the project for its repository. For work spanning repositories, use the primary project if one is clear. If there is no obvious project, use the agent's default projectless location. Honor a folder or project the user explicitly names.
 3. Create the chat and start the task using the current agent's available capabilities. Use the normal local project by default. Create a worktree only if the user asks for one.
-4. Pin the chat and verify it appears in the pinned list. Check sidebar organization actions as well as tools named for pinning. In Codex, moving a chat to the pinned section pins it. Keep it pinned until the user has read the result. If no permitted pin action is available, say so and ask the user to pin it.
+4. Check the existing sidebar sections. Use the section the user names. Otherwise, place the chat in a clearly matching custom section, such as Review for a PR review or Build for implementation. Use Pinned when requested or when no section clearly fits. Verify that the chat appears in the chosen section. If placement is unavailable, return the chat link and name the intended section.
 5. Give the user a way to open the chat and say what task was started.
 
 ## Chats from a queue
 
 Pass in the queue location, entry source link, next action, completion outcome, and queue history conventions. Include any enabled outcome-capture preferences. Do not enable daily notes or Outcomes merely because the task came from a queue. Keep the chat pending while the user has anything left to do.
 
-Include these finish instructions in the opening prompt. When the user says “wrap up” or otherwise finishes the task, check the linked entry. Before removing it, preserve its outcome and source link according to the supplied queue history conventions. Keep any remaining user action in the queue. Mark a completed chat with a leading ✅ and unpin it. Keep it pinned while the result awaits the user’s review.
+Include these finish instructions in the opening prompt. When the user says “wrap up” or otherwise finishes the task, check the linked entry. Before removing it, preserve its outcome and source link according to the supplied queue history conventions. Keep any remaining user action in the queue. Mark a completed chat with a leading ✅ and return it to the regular chat list. Keep it in its sidebar section while the result awaits the user’s review.
 
-If the app cannot create, start, link, or pin a chat, say which part is unavailable and offer the closest supported handoff. Do not silently switch agents or claim the task was started.
+If the app cannot create, start, link, or place a chat, say which part is unavailable and offer the closest supported handoff. Do not silently switch agents or claim the task was started.

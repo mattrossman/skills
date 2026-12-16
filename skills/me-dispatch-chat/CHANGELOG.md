@@ -1,3 +1,9 @@
+## 2026-12-07
+
+### File dispatched chats in matching sidebar sections
+
+Use an existing sidebar section that matches the task. Keep Pinned as a fallback so chats are easy to find when no section fits.
+
 ## 2026-11-19
 
 ### Verify dispatched chats are pinned

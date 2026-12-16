@@ -17,16 +17,12 @@ Keep the leading ✅ when renaming a completed chat. If the user resumes work, r
 
 ## Title format
 
-Use `<emoji> <Category> - <subject> [- <qualifier>]`.
+Use a short, plain subject in sentence case. Add a qualifier only when it helps distinguish related chats, such as a PR number or a review phase. Use sidebar sections for grouping. Omit category labels and category emojis from titles.
 
-Keep the subject to 3–5 lowercase words. Add a qualifier only to distinguish similar chats, such as a PR number, person, phase, or repository. Leave unrelated chats untagged when no category fits.
+Prefix only ranked priorities with 🥇, 🥈, or 🥉 for first, second, or third. Follow the user's ranking and leave unranked chats plain. Keep a medal when adapting the subject unless the priority changes or the task is complete.
 
-- 🔨 Build - writing a change
-- 👀 Review - reading a diff
-- 📊 Research - finding out what is true from code, data, or people
-- 💬 Discussion - working out what to do
-- 📝 Draft - copy intended for humans
-- 🏠 Meta - agent guidance, tooling, and setup
-- 🧭 Triage - deciding what is next or waiting
+Examples:
 
-Examples of recognizable subjects include “database hostname compatibility”, “search results pagination”, and “weekly update wording”.
+- 🥇 Offline cache rollout
+- 🥈 Retry behavior review - PR 123
+- Search results pagination

@@ -85,25 +85,4 @@
 
 # Session titles
 
-In a new session, rename it before your first tool call. The auto-generated
-title is always wrong, so do this without being asked.
-
-Keep the title current for the whole session. Before starting work that
-changes the category (e.g. 💬 Discussion → 🔨 Build when a skill or request
-moves from planning to implementing) or the subject (the topic drifted),
-rename first, then continue.
-
-Use `<emoji> <Category> - <subject> [- <qualifier>]`. Subject is 3-5 words,
-lowercase. Qualifier only to tell near-identical sessions apart (PR number,
-person, phase, repo). Leave untagged when nothing fits.
-
-- 🔨 Build - writing a change
-- 👀 Review - reading a diff
-- 📊 Research - finding out what's true, from code, data, or people
-- 💬 Discussion - working out what we should do
-- 📝 Draft - copy that goes to humans
-- 🏠 Meta - how I work, my own tooling and setup
-- 🧭 Triage - what's next, what's waiting
-
-🔨 Build - add offline cache - PR 123
-👀 Review - review retry behavior - second pass
+In a new session, rename it before your first tool call. Keep the title current when the subject or purpose changes. Use the title format in `me-rename-chat`.

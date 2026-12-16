@@ -1,3 +1,15 @@
+## 2026-12-08
+
+### Clear priority medals on completion
+
+Remove the medal when a chat is complete so the title no longer signals an active priority.
+
+## 2026-12-04
+
+### Clear custom sidebar placement on completion
+
+Return completed chats to the regular chat list so they stop appearing in sections used for active work. Keep archiving opt-in.
+
 ## 2026-12-01
 
 ### Match review queue entries by source link

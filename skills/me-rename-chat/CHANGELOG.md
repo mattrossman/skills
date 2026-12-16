@@ -1,3 +1,9 @@
+## 2026-12-08
+
+### Use plain titles and medals for priority
+
+Let sidebar sections carry the category. Use gold, silver, and bronze for explicitly ranked chats so priorities stand out at a glance.
+
 ## 2026-11-12
 
 ### Preserve completed chat titles
