@@ -25,6 +25,15 @@
 - **Show, don't tell.** Make explanations, proposals, reviews, and drafts concrete with the smallest useful example, proposed wording, or observed result. Use the demonstration to replace prose it makes redundant. Keep direct answers short when they already suffice, and distinguish illustrative examples from verified evidence.
 - When writing documentation, start from the reader's context. Include only steps needed for that document's purpose, and point to the existing source of truth instead of duplicating details it maintains.
 
+- Treat visual presentation as part of writing. When layout affects
+  readability, inspect the rendered result in its intended destination
+  when practical. Check spacing, grouping, hierarchy, line wrapping,
+  and how easily a reader can find the important information.
+- When comparing formatting options, judge them by their rendered
+  appearance. Fix visual problems and check the result again.
+  If you can only inspect the source, say so when that limits your
+  recommendation.
+
 - When iterating on UI with live reloading, apply small visual changes as you propose them so I can see the result.
 
 - When saying a behavior will change in future, distinguish a change for this conversation from durable guidance. If guidance was changed, identify the file and show the relevant text. If it was not, say so and do not imply the preference was saved.
