@@ -15,7 +15,7 @@ When writing or revising a skill, simplify the prose and point readers to facts 
 
 ## Create
 
-1. Choose the skill's scope and destination from its intended audience, the user's request, and existing conventions. Check configured private and shared destinations before choosing. Keep a personal workflow in the private destination; use a shared destination when the workflow is intended for sharing. If the destination remains unclear, ask. Before proposing a name, read the destination's contribution instructions and inspect existing skill names. Prefix the user's personal skills with `me-`. Name the concrete action and match the frontmatter name to the directory.
+1. Choose the skill's scope and destination from its intended audience, the user's request, and existing conventions. Check configured private and shared destinations before choosing. Keep a personal workflow in the private destination. Use a shared destination when the workflow is intended for sharing. If the destination remains unclear, ask. Before proposing a name, read the destination's contribution instructions and inspect existing skill names. Prefix the user's personal skills with `me-`. Name the concrete action and match the frontmatter name to the directory.
 2. Write a concise description that explains when the skill applies. Avoid redundant invocation instructions.
 3. Draft the workflow and its dependencies. Describe the behavior needed, include correctness-critical instructions, and provide fallbacks for optional skills or tools.
 4. Show the proposed name, description, and full body before creating the skill. Follow the destination's changelog convention. If there isn't one, create a changelog when the skill first changes substantively.
@@ -30,7 +30,7 @@ When writing or revising a skill, simplify the prose and point readers to facts 
 
 ## Verify behavior
 
-Run one fresh-context trial when asked or when a workflow change is hard to verify by inspection. Skip wording-only edits unless asked.
+Verify the proposed skill before asking for approval. Run one fresh-context trial when asked or when a workflow change is hard to verify by inspection. For changes that can be verified by inspection, walk through a realistic request.
 
 1. Pick one realistic request and decide what the agent should do or produce. If tuning a reported failure, reuse the observed result or try the current skill first.
 2. Give a fresh agent the candidate skill, the request, and the context it would have in normal use. Keep the expected result and edit history out of its prompt. Use fixtures when live tools are unnecessary.

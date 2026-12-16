@@ -1,3 +1,9 @@
+## 2026-12-04
+
+### Use the shared skill verification workflow
+
+Run me-skill’s verification workflow before asking for approval of a skill correction.
+
 ## 2026-11-18
 
 ### Use the memory placement workflow

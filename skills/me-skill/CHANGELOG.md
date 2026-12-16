@@ -2,6 +2,10 @@
 
 ## 2026-12-04
 
+### Verify proposed changes before approval
+
+Check the draft against a realistic request before asking for approval. Use a fresh-context trial when requested or when inspection is insufficient.
+
 ### Verify skill behavior in fresh context
 
 Use a single trial to check workflow changes that are hard to verify by inspection. Reuse an observed failure as the baseline and retry once after a focused revision to keep verification lightweight.
