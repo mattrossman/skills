@@ -9,31 +9,14 @@ description: Work through review feedback on the user's PR. Verify open threads,
 
 1. Read the PR's review threads, review bodies, and the user's existing replies (default: current branch). Build the worklist from open threads and explicit requests in review bodies. Skip threads the user already resolved or answered. Skip AI-generated findings marked unverified or presented as optional unless the user asks to investigate them.
 2. Verify each worklist item before rating it. Check the code at the PR head, and real data (CI artifacts, traces, rollouts) where the claim is about runtime behavior. Diff against the base branch to tell new issues from existing ones.
-3. Show an inventory table, most important first:
-
-   | # | Comment | Verified? | New in this PR? | Priority |
-
-   - Comment: one sentence with a direct link to the inline thread or review body.
-   - Verified: ✅ with the evidence (file:line, trace, run), or ⚠️ Plausible when not reproduced.
-   - New in this PR: New, Not new (exists on base), or Partly (made stale by this PR).
-   - Priority: 🔴 High, 🟠 Medium, 🟡 Low, ⚪ Trivial. Note the reviewer's own blocker/nit label.
-
-   Offer to save the table to the user's daily notes if configured.
-4. Work items one at a time, in the user's order. For each one:
-   - Explain the issue with proof from a real run or trace where possible, not only code reading.
-   - Say what a fix involves and which affected workflows or variants it covers.
-   - Wait for the user's approval before changing code unless they already asked you to fix it. "Next #N" means explain, not fix.
-   - Then make the minimal fix plus a test that fails on the old code and passes on the new.
-   - Show the diff. For runtime changes, rerun the affected workflow and link the result when available.
-   - If a full fix needs more than a small diff, or would only cover some cases, propose a follow-up issue instead.
-5. Commit and push only when the user asks. Put the destination thread's full URL immediately before each reply draft in a code block. Before sending the handoff, check that every draft has its destination beside it.
-6. End each step with what's left in the inventory.
+3. Present one item at a time, in the user's order or most important first. If the user asks for an inventory, show each item's source, verification, whether it is new in the PR, and priority. Keep reply drafts with the individual item.
+4. Explain the current comment, link its thread or review body, and show the evidence and proposed diff. Note whether the issue is new in the PR and whether the reviewer called it a blocker or a nit. You may investigate other items and prepare uncommitted fixes when asked to address feedback. When asked only to explain, wait before editing. Make the smallest fix and verify it against the original failure. For runtime changes, rerun the affected workflow and link the result when available. Propose a follow-up if the fix needs a larger change.
+5. Commit or push only when the user explicitly asks. Include only the items they approved. After pushing, include the current item's complete copy-ready reply with the actual commit SHA in the same response as the push result. Say how many items remain and wait for the user before presenting the next one.
 
 ## Replies
 
-- Confirm a fix in one or two sentences. Lead with what changed and link the short commit SHA. For example, "Updated the example to set `option: false` explicitly in [SHORT_SHA](COMMIT_URL)."
-- If the thread already makes the fix clear, "Addressed in [SHORT_SHA](COMMIT_URL)." is enough. When verification answers the reviewer's concern, name what you checked and what happened. For example, "I reran the import with an empty file. It now returns a validation error." Link the evidence when available.
-- Use a clearly marked commit-link placeholder while the fix is local. If you're unsure how to phrase a reply, check a few of the user's previous replies.
+- Put the destination's direct URL immediately before the fenced reply. Use one or two sentences. Lead with what changed and use the short commit SHA as a GitHub autolink. If the fix is already clear from the thread, "Addressed in SHORT_SHA." is enough. Include what you verified if it answers the reviewer's concern.
+- If the user asks for a draft while the fix is still local, use a clearly marked SHA placeholder.
 - Say why when declining or deferring, and link the follow-up issue.
 - Never post. The user posts the replies.
 - For a new comment on a diff line (not a reply), use the `me-draft-review-comment` format: deep link to the line, then the draft.
