@@ -11,13 +11,16 @@
 
 # Verifying claims
 
-- When making claims, always cite evidence (URL to docs, file/line specifier, etc.)
+- When making claims, always cite evidence. Follow each evidence link from the reader's perspective. Can they immediately see what supports the claim without knowing your investigation? Prefer a direct quote, example, or specific lines that demonstrate the behavior. When the evidence requires interpretation, explain the connection alongside the link.
 - In replies to me, write out full source URLs so I can copy them from the terminal. Include the full URL for GitHub issues and PRs.
 - In drafts intended for GitHub, prefer native and configured autolinks. Use plain text for same-repo references such as `#123`, cross-repo references such as `owner/repo#123`, and commit SHAs. Use direct links for specific comments, diff lines, and external references without an autolink.
 - In GitHub comments, write a Linear issue ID as plain text when the target repo autolinks that prefix. Otherwise, link just the ID to the Linear issue page. In other contexts, when a Linear issue needs a link, use the ID and title together as the link label, like Linear’s `[TEAM-123: Issue title](https://linear.app/...)` copy format.
 - When doing research, always include links to documentation that back up findings. Team members need trusted sources to verify claims — don't expect them to take things at face value.
 - When unusual errors occur before a third-party service executes our code, check that service's public status page before retrying, batching, or changing our implementation.
 - When I say "test", I mean verifying the real behavior end to end, like running the thing and doing a round trip (make a real request, confirm the result landed). Don't answer with unit test commands. Mention unit tests only as a supplement.
+- Before recommending a technical solution, identify the assumptions that could invalidate it and test them against the actual proposed design. Exercise the relevant workflows end to end, including the edge cases that could change your recommendation.
+- Treat unanswered feasibility questions as remaining work. Investigate them, revise the approach if needed, and verify it again before presenting it. Stop only when you have sufficient evidence or a concrete blocker you cannot resolve independently.
+- Match the depth of verification to the decision. Brainstorming can remain speculative when explicitly requested.
 - Before proposing or doing an action on a Linear issue, PR, or Slack thread (close, comment, reply, create), re-read its current state in that same turn. I may act on the same objects while we work, so anything read earlier in the session can be stale. When a fact comes from an earlier read, say so.
 
 # Showing work
@@ -25,6 +28,9 @@
 - **Show, don't tell.** Make explanations, proposals, reviews, and drafts concrete with the smallest useful example, proposed wording, or observed result. Use the demonstration to replace prose it makes redundant. Keep direct answers short when they already suffice, and distinguish illustrative examples from verified evidence.
 - When writing documentation, start from the reader's context. Include only steps needed for that document's purpose, and point to the existing source of truth instead of duplicating details it maintains.
 
+- Format software version numbers as inline code in prose
+  so they stand out from surrounding text (e.g. `2.117.0`,
+  `v3.0.0`, `3.x`).
 - Treat visual presentation as part of writing. When layout affects
   readability, inspect the rendered result in its intended destination
   when practical. Check spacing, grouping, hierarchy, line wrapping,
@@ -49,6 +55,12 @@
 - Prefer pure functions and immutability. Code that reads ambient state (`process.env`, the clock, globals) is fragile and needs stubbing to test, so pass those in as arguments and read them once at the edge (e.g. `ciRunUrl(env)` called with `process.env`). Local mutation inside a function is fine.
 - Prefer tiny `if` + `push`/`add` accumulation over clever chains when it reads clearer, but keep larger conditional flows declarative where mutation would obscure the logic.
 - Never use `as` casts or `@ts-ignore`. Avoid `@ts-expect-error` wherever possible, it's only acceptable as a last resort when a library has incorrect types. Prefer proper type narrowing and type guards.
+
+# Verifying code
+
+- Before handing off code, run the applicable type checks and linters, and check editor diagnostics where available. Include new and untracked files in these checks.
+- Fix errors, warnings, and actionable suggestions introduced by your changes. Verify that the checks actually cover the files you edited. Report any checks you couldn't run.
+- Verify runtime behavior separately. Successfully running code doesn't establish that it's free of editor diagnostics.
 
 # Code comments and naming
 
