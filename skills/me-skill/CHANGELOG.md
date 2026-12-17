@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-17
+
+### Test changes to agent behavior
+
+Use fresh agents for judgment and writing changes because reading the instructions alone cannot show how an agent will apply them.
+
 ## 2026-12-04
 
 ### Verify proposed changes before approval

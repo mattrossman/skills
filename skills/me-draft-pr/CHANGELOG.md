@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-17
+
+### Attribute decisions accurately
+
+Avoid implying team consensus on independent implementation decisions. Make ownership clear from the reviewer's perspective.
+
+### Verify rendered Markdown
+
+Check GitHub's rendered output because a correct source diff can still introduce unintended formatting.
+
+### Preserve independent edits to published PRs and saved drafts
+
+Update each version independently and flag differences in the affected passage so manual edits remain visible.
+
 ## 2026-12-03
 
 ### Keep routine CI checks out of PR drafts

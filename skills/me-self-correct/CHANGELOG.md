@@ -1,3 +1,9 @@
+## 2026-12-17
+
+### Check the decision behind a correction
+
+Test whether a rule generalizes and preserves valid behavior. Verify the exact proposal before presenting it for approval.
+
 ## 2026-12-04
 
 ### Use the shared skill verification workflow

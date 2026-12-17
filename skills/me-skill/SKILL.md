@@ -30,7 +30,7 @@ When writing or revising a skill, simplify the prose and point readers to facts 
 
 ## Verify behavior
 
-Verify the proposed skill before asking for approval. Run one fresh-context trial when asked or when a workflow change is hard to verify by inspection. For changes that can be verified by inspection, walk through a realistic request.
+Verify the proposed skill before asking for approval. Run a fresh-context trial when asked or when a change depends on how an agent interprets a request, makes a decision, or writes a response. Reserve inspection for directly checkable changes such as paths and links.
 
 1. Pick one realistic request and decide what the agent should do or produce. If tuning a reported failure, reuse the observed result or try the current skill first.
 2. Give a fresh agent the candidate skill, the request, and the context it would have in normal use. Keep the expected result and edit history out of its prompt. Use fixtures when live tools are unnecessary.
