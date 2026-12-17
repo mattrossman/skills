@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-17
+
+### Ground alternatives in the demonstrated problem
+
+Show how an alternative addresses a concrete failure and check that the evidence supports the proposed design. A working prototype can differ from the recommendation in ways that affect its correctness.
+
+### Choose a review location that shows the issue
+
+A link can land on the right line number and still leave the reader guessing why the comment belongs there. Check the surrounding code and use a PR-level comment when no short range shows the design concern.
+
 ## 2026-12-04
 
 ### Draft PR handoffs

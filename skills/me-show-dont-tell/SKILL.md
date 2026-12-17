@@ -5,6 +5,10 @@ description: Make drafts concrete with examples, diffs, screenshots, or observed
 
 Don't overuse prose. Leverage the smallest visual example that makes the point instead. Make ideas self-documenting.
 
+When a draft explains how parts interact or how a flow changes, include a small diagram if it makes the point clearer than prose alone. Reuse a visual that helped explain the idea to the user when it also helps the intended reader.
+
+When comparing flows, explain the current behavior and show its diagram in a fenced block. Then introduce the proposal and show it in a second block with matching labels and layout. For a small code edit, a single diff often suffices.
+
 ## Good
 
 - Hyperlinks
