@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-21
+
+### Check failure handling and cost before review
+
+Ask the independent reviewer to check visible failures and repeated costs at realistic scale so these issues surface before submission.
+
 ## 2026-12-03
 
 ### Move whole-diff review to this skill
