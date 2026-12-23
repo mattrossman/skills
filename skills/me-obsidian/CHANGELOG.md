@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23
+
+### Apply shared styles to a specific vault
+
+Use the CLI to check live styles because a saved snippet can still be inactive. Keep file edits available without the CLI and distinguish shared changes from local overrides so one vault can keep its own preferences.
+
 ## 2026-11-12
 
 ### Rewrite the whole outcome when updating

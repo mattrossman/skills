@@ -5,7 +5,7 @@ description: Read and write Obsidian notes, organize daily work and drafts, and 
 
 ## Dependencies
 
-- Access to the user's Obsidian vault and its configured location. If the location is unknown, ask for it.
+- Use the requested vault or the user's configured default. Match its path against `obsidian vaults verbose` when available. Ask if the target is still unclear.
 - Read the vault's own instructions before writing notes.
 - Recommended Obsidian plugins: **Periodic Notes**, configured with daily folder `Daily Notes` and format `YYYY/MM/YYYY-MM-DD/YYYY-MM-DD`, and **Folder notes**, configured to use a same-named Markdown note inside the folder. These make daily notes easy to create and navigate in Obsidian. The agent can still read and write the files without them.
 - **Calendar** is optional for navigating daily notes by date.
@@ -13,8 +13,12 @@ description: Read and write Obsidian notes, organize daily work and drafts, and 
 
 ## Obsidian configuration
 
-- Change settings headlessly by editing files in the vault's `.obsidian/` directory. Do not take over the Obsidian UI unless the user explicitly requests it.
+- Prefer the [Obsidian CLI](https://obsidian.md/help/cli) for live changes. Pass `vault="<name>"` before the command. If the CLI is unavailable or the name is ambiguous, edit the target vault’s configuration files directly. Do not take over the Obsidian UI unless the user explicitly requests it.
 - Inspect existing configuration first: `hotkeys.json` holds keyboard bindings, `community-plugins.json` lists enabled plugins, and `plugins/<plugin-id>/data.json` holds plugin settings. Preserve unrelated settings and check hotkeys against both custom bindings and command defaults.
+- When asked to apply shared styling, follow the user's dotfiles layout. Link only the shared appearance settings and their CSS snippets into the target vault’s configuration folder (usually `.obsidian/`). Preserve existing local files before replacing them. If the vault has its own appearance preferences to keep, merge the requested settings into a local copy.
+- Resolve symlinks before editing. Edit the shared source for changes meant for every linked vault. For a vault-only change, make a local copy first.
+- Check `theme` and `snippets:enabled` in the target vault. Use `snippet:enable name="<snippet>"` for missing styles. Check the computed style on an affected element in the running app when possible.
+- If a linked snippet still renders old CSS, check that the installed version supports these internal methods before using CLI `eval`. With `c = app.customCss` and `name` set to the snippet name, run `c.csscache.delete(c.getSnippetPath(name))` then `await c.loadSnippets()` inside an async function. Recheck the rendered style.
 - Read back edited files and validate their JSON. Distinguish saved configuration from changes confirmed active in the running app. If a reload or restart is needed, tell the user instead of initiating it through computer use.
 
 ## Daily notes and work items
