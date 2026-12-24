@@ -13,10 +13,13 @@ description: Read and write Obsidian notes, organize daily work and drafts, and 
 
 ## Obsidian configuration
 
+- Decide who needs each change and its dependencies. Share personal defaults that make sense in a fresh, unrelated vault. Keep work workflows in the relevant work configuration, vault-specific settings in that vault, and device paths and secrets local.
+- Follow the user's setup guide. Resolve symlinks before editing and check them again after app changes. Link fully shared files. Keep a local copy when a file mixes shared and vault-specific settings.
+- When working on configuration, compare local copies with dotfiles by command ID and plugin ID. Reconcile personal changes made in Obsidian back into dotfiles and shared updates into the vault. Preserve local exceptions. If intent or direction is unclear, show the difference and ask before overwriting it.
+- Verify the whole change from a fresh vault’s perspective, including files that settings reference. Report what works locally, which shared files changed, what the remote branch contains and any remaining setup. Link the evidence and flag untracked files.
 - Prefer the [Obsidian CLI](https://obsidian.md/help/cli) for live changes. Pass `vault="<name>"` before the command. If the CLI is unavailable or the name is ambiguous, edit the target vault’s configuration files directly. Do not take over the Obsidian UI unless the user explicitly requests it.
 - Inspect existing configuration first: `hotkeys.json` holds keyboard bindings, `community-plugins.json` lists enabled plugins, and `plugins/<plugin-id>/data.json` holds plugin settings. Preserve unrelated settings and check hotkeys against both custom bindings and command defaults.
 - When asked to apply shared styling, follow the user's dotfiles layout. Link only the shared appearance settings and their CSS snippets into the target vault’s configuration folder (usually `.obsidian/`). Preserve existing local files before replacing them. If the vault has its own appearance preferences to keep, merge the requested settings into a local copy.
-- Resolve symlinks before editing. Edit the shared source for changes meant for every linked vault. For a vault-only change, make a local copy first.
 - Check `theme` and `snippets:enabled` in the target vault. Use `snippet:enable name="<snippet>"` for missing styles. Check the computed style on an affected element in the running app when possible.
 - If a linked snippet still renders old CSS, check that the installed version supports these internal methods before using CLI `eval`. With `c = app.customCss` and `name` set to the snippet name, run `c.csscache.delete(c.getSnippetPath(name))` then `await c.loadSnippets()` inside an async function. Recheck the rendered style.
 - Read back edited files and validate their JSON. Distinguish saved configuration from changes confirmed active in the running app. If a reload or restart is needed, tell the user instead of initiating it through computer use.
@@ -32,21 +35,11 @@ description: Read and write Obsidian notes, organize daily work and drafts, and 
 
 Use this format when the user asks for outcomes or their guidance enables outcome capture. Otherwise, preserve their existing note format.
 
-- Before adding an outcome, identify the concrete result and evidence someone can inspect, such as a shared response, published change, completed review, verified behavior, or recorded decision. A larger task can remain unfinished after producing such a result. Keep preliminary research and local drafting in work notes or the pending queue until they produce a result worth reporting.
+- Before adding an outcome, identify the concrete result and evidence someone can inspect, such as a shared response, published change, completed review, verified behavior, or recorded decision. A larger task can remain unfinished after producing such a result. Keep preliminary research and local drafting in work notes until they produce a result worth reporting.
 - Use one bullet per workstream, usually one or two short sentences covering the current result and any meaningful remaining action. On each update, rewrite the entire bullet from the current facts rather than replacing a status phrase with more history. Read the whole replacement before saving. Move supporting detail to linked work notes and preserve useful evidence links. Keep separate results distinct.
 - Describe what the user did and what changed or was learned. Include remaining work when it helps explain the progress. A useful check-in can record learning or alignment without claiming a decision or measurable impact.
 - Link to the source or a detailed work note. Keep implementation history, commands, test results, and review commentary in that linked material. Before saving, check that each outcome can be understood at a glance and retains a useful source or work-note link when available, including after shortening or combining entries. Use observed results or the user’s clear report. Preserve uncertainty and the user’s contribution. Do not invent impact.
-- Read the current note before editing. Preserve unrelated content and earlier days. Avoid duplicates and keep useful evidence when combining entries. Keep detailed notes, task tracking, queue housekeeping, and verification commentary outside Outcomes.
-
-## Review queue
-
-Use a review queue only when the user requests it or supplies one through their guidance or the task context. Use its configured location and history conventions. Do not create a queue as part of ordinary note work.
-
-- Each entry has an unchecked task, the person waiting, a source link, and a concrete next action. Add a priority or revisit date when useful. A revisit date prompts reassessment, not a promise to finish that day.
-- When planning a day or week, read the queue and choose what fits current priorities. Link to the queue from the daily note instead of copying pending entries forward. Missed items stay in the queue.
-- Before removing a completed, canceled, or handed-off entry, preserve its outcome and source link according to those history conventions. Record meaningful deferrals there too. When the configured history is daily Outcomes, update an existing workstream bullet where appropriate. Preserve earlier history.
-- Read the queue before editing. Match reviews by the underlying PR, issue, document, or decision, even when pings use different message URLs or channels. Consolidate the same logical review into one entry, preserving its next action and priority. Put the review request thread and person waiting first under **Follow-ups**, with the action needed there. List any other place needing a response separately, including the original message when a request is cross-posted. Keep dated supporting evidence and past status updates under **Context**, not follow-ups. Verify the source before marking work resolved. Preserve unverified legacy entries with their status clearly marked.
-- Linear keeps the underlying implementation issue and its owner. The queue tracks the user's review action. Do not create a duplicate Linear issue for each review.
+- Read the current note before editing. Preserve unrelated content and earlier days. Avoid duplicates and keep useful evidence when combining entries. Keep detailed notes, task tracking, and verification commentary outside Outcomes.
 
 ## Editing and links
 

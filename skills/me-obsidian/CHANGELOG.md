@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-24
+
+### Reconcile settings edited in Obsidian
+
+Keep mixed settings editable in the app. Compare individual entries with shared defaults so local exceptions survive updates without a generation step.
+
+### Separate personal and work settings
+
+Check whether a workflow belongs in an unrelated vault before sharing it. Move work queue instructions to the relevant work guidance and preserve local overrides when applying shared defaults.
+
+### Verify portable settings
+
+A shared setting can enable a file that exists in just one vault. Check both sides and distinguish local changes from what another machine can retrieve.
+
 ## 2026-12-23
 
 ### Apply shared styles to a specific vault
